@@ -192,7 +192,8 @@ jobs:
           # self-hosted раннері (.github/workflows/local-windows-validation.yml).
           $result = Invoke-Pester -Path @(
               'tests/SourceParserCheck.Tests.ps1',
-              'tests/ParameterSurface.Tests.ps1'
+              'tests/ParameterSurface.Tests.ps1',
+              'tests/ClaudeHooks.Tests.ps1'
           ) -PassThru
 
           if ($result.FailedCount -gt 0) {
